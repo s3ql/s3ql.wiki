@@ -25,7 +25,7 @@ If S3QL does not suit your needs, you might be interested in one of the followin
 
  * [[JungleDisk|http://www.jungledisk.com/]]; the oldest of the s3 file systems. Commercial.
 
- * With [[EBS|http://aws.amazon.com/ebs/]] one can access S3 buckets as block-devices on [[http://aws.amazon.com/ec2/|EC2]] instances. Since the block device exists "within AWS" on the EC2 instance,  this circumvents many principal problems that [[http://code.google.com/p/s3backer|S3backer]] faces. From the EC2 instance, a created filesystem can then be exported using any network filesystem (e.g. [[http://fuse.sourceforge.net/sshfs.html|sshfs]]).
+ * With [[EBS|http://aws.amazon.com/ebs/]] one can access S3 buckets as block-devices on [[EC2|http://aws.amazon.com/ec2/]] instances. Since the block device exists "within AWS" on the EC2 instance,  this circumvents many principal problems that [[S3Backer|http://code.google.com/p/s3backer]] faces. From the EC2 instance, a created filesystem can then be exported using any network filesystem (e.g. [[sshfs|http://fuse.sourceforge.net/sshfs.html]]).
 
  * [[Quillen|http://code.google.com/p/quillen]] is a snapshot-based backup program that stores its data directly in S3. 
 
