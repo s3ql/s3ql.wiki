@@ -1,4 +1,4 @@
-= S3QL Wike =
+= S3QL Wiki =
 
 Welcome to the s3ql wiki! There isn't much here yet - feel free to add content!
 
