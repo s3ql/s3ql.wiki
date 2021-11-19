@@ -7,26 +7,24 @@ Welcome to the s3ql wiki! There isn't much here yet - feel free to add content!
 If S3QL does not suit your needs, you might be interested in one of the following projects. 
 (Note that there are several projects named //s3fs//.)
 
- * [[OpenDedup|http://www.opendedup.org/]]. An open source de-duplicating file system that also has an S3 backend.
+ * [[OpenDedup|https://opendedup.org/odd/]]. An open source de-duplicating file system that also has an S3 backend.
 
- * [[LessFS|http://www.lessfs.com/]]. An open source de-duplicating file system without network storage support.
+ * [[LessFS|https://sourceforge.net/projects/lessfs/]]. An open source de-duplicating file system without network storage support.
 
  * [[s3fs|https://github.com/s3fs-fuse/s3fs-fuse]] implements basic filesystem support, including large files.
 
- * [[S3FSLite|http://github.com/russross/s3fslite]] is a fork of the above-mentioned s3fs.
+ * [[S3FSLite|https://github.com/russross/s3fslite]] is a fork of the above-mentioned s3fs.
 
- * [[s3fs-python|https://fedorahosted.org/s3fs/]] Stores data in Amazon S3. Compression support, no data-duplication. No development since 2011.
+ * [[s3fs-python|https://github.com/fsspec/s3fs/]] Stores data in Amazon S3. Compression support, no data-duplication. No development since 2011.
 
- * [[S3backer|http://code.google.com/p/s3backer]] exposes S3 as a virtual block device. You can use it with any filesystem you want.
+ * [[S3backer|https://github.com/archiecobbs/s3backer]] exposes S3 as a virtual block device. You can use it with any filesystem you want.
 
- * [[ElasticDrive|http://www.elasticdrive.com/]]; another commercial product
+ * [[ObjectiveFS|https://objectivefs.com/]]; a commercial AWS S3 file system. It allows file systems to be mounted simultaneously on multiple computers.
 
- * [[ObjectiveFS|http://www.objectivefs.com/]]; a commercial AWS S3 file system. It allows file systems to be mounted simultaneously on multiple computers.
+ * [[JungleDisk|https://www.jungledisk.com/complete-backup/]]; the oldest of the s3 file systems. Commercial.
 
- * [[JungleDisk|http://www.jungledisk.com/]]; the oldest of the s3 file systems. Commercial.
+ * With [[EBS|https://aws.amazon.com/ebs/]] one can access S3 buckets as block-devices on [[EC2|https://aws.amazon.com/ec2/]] instances. Since the block device exists "within AWS" on the EC2 instance,  this circumvents many principal problems that [[S3Backer|https://github.com/archiecobbs/s3backer]] faces. From the EC2 instance, a created filesystem can then be exported using any network filesystem (e.g. [[sshfs|https://github.com/libfuse/sshfs]]).
 
- * With [[EBS|http://aws.amazon.com/ebs/]] one can access S3 buckets as block-devices on [[EC2|http://aws.amazon.com/ec2/]] instances. Since the block device exists "within AWS" on the EC2 instance,  this circumvents many principal problems that [[S3Backer|http://code.google.com/p/s3backer]] faces. From the EC2 instance, a created filesystem can then be exported using any network filesystem (e.g. [[sshfs|http://fuse.sourceforge.net/sshfs.html]]).
-
- * [[Quillen|http://code.google.com/p/quillen]] is a snapshot-based backup program that stores its data directly in S3. 
+ * [[Quillen|https://code.google.com/archive/p/quillen/]] is a snapshot-based backup program that stores its data directly in S3. 
 
  * [[goofys|https://github.com/kahing/goofys]] offers better performance but less POSIX support
