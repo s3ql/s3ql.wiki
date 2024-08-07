@@ -28,3 +28,7 @@ If S3QL does not suit your needs, you might be interested in one of the followin
  * [[Quillen|https://code.google.com/archive/p/quillen/]] is a snapshot-based backup program that stores its data directly in S3. 
 
  * [[goofys|https://github.com/kahing/goofys]] offers better performance but less POSIX support
+
+ * [[Rclone|https://rclone.org/]]; rsync-like tool to sync files to/from/between cloud providers. Also supports mounting. Less posix support.
+
+ * [[S3Drive|https://s3drive.app/]]; Android/iOS/Desktop app to mount cloud storage, and to sync or back up files regularly. Compatible with Rclone.
